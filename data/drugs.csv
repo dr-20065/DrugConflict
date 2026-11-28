@@ -1,0 +1,23 @@
+drug_id,generic_name,brand_names,active_ingredient,atc_code,label_source
+drug:warfarin,Warfarin,Coumadin;Jantoven,warfarin sodium,B01AA03,DM_WARFARIN
+drug:aspirin,Aspirin,Bayer;Ecotrin;Ecosprin,aspirin,B01AC06,DM_ASPIRIN
+drug:ibuprofen,Ibuprofen,Advil;Motrin;Brufen,ibuprofen,M01AE01,DM_IBUPROFEN
+drug:clopidogrel,Clopidogrel,Plavix,clopidogrel bisulfate,B01AC04,DM_CLOPIDOGREL
+drug:omeprazole,Omeprazole,Prilosec,omeprazole,A02BC01,DM_OMEPRAZOLE
+drug:simvastatin,Simvastatin,Zocor,simvastatin,C10AA01,DM_SIMVASTATIN
+drug:atorvastatin,Atorvastatin,Lipitor,atorvastatin calcium,C10AA05,DM_ATORVASTATIN
+drug:clarithromycin,Clarithromycin,Biaxin,clarithromycin,J01FA09,DM_CLARITHROMYCIN
+drug:fluconazole,Fluconazole,Diflucan,fluconazole,J02AC01,DM_FLUCONAZOLE
+drug:ketoconazole,Ketoconazole,Nizoral,ketoconazole,J02AB02,DM_KETOCONAZOLE
+drug:itraconazole,Itraconazole,Sporanox,itraconazole,J02AC02,DM_ITRACONAZOLE
+drug:fluoxetine,Fluoxetine,Prozac;Sarafem,fluoxetine hydrochloride,N06AB03,DM_FLUOXETINE
+drug:sertraline,Sertraline,Zoloft,sertraline hydrochloride,N06AB06,DM_SERTRALINE
+drug:tramadol,Tramadol,Ultram,tramadol hydrochloride,N02AX02,DM_TRAMADOL
+drug:sildenafil,Sildenafil,Viagra;Revatio,sildenafil citrate,G04BE03,DM_SILDENAFIL
+drug:nitroglycerin,Nitroglycerin,Nitrostat,nitroglycerin,C01DA02,DM_NITROGLYCERIN
+drug:lisinopril,Lisinopril,Zestril;Prinivil,lisinopril,C09AA03,DM_LISINOPRIL
+drug:spironolactone,Spironolactone,Aldactone,spironolactone,C03DA01,DM_SPIRONOLACTONE
+drug:digoxin,Digoxin,Lanoxin,digoxin,C01AA05,DM_DIGOXIN
+drug:amiodarone,Amiodarone,Pacerone;Cordarone,amiodarone hydrochloride,C01BD01,DM_AMIODARONE
+drug:carbamazepine,Carbamazepine,Tegretol,carbamazepine,N03AF01,DM_CARBAMAZEPINE
+drug:metoprolol,Metoprolol,Lopressor;Toprol-XL,metoprolol tartrate/succinate,C07AB02,DM_METOPROLOL

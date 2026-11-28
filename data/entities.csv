@@ -1,0 +1,105 @@
+entity_id,type,name,role,xref,description
+enzyme:cyp3a4,enzyme,CYP3A4,pk,UniProt:P08684,Cytochrome P450 drug-metabolising enzyme
+enzyme:cyp2c9,enzyme,CYP2C9,pk,UniProt:P11712,Cytochrome P450 drug-metabolising enzyme
+enzyme:cyp2c19,enzyme,CYP2C19,pk,UniProt:P33261,Cytochrome P450 drug-metabolising enzyme
+enzyme:cyp2d6,enzyme,CYP2D6,pk,UniProt:P10635,Cytochrome P450 drug-metabolising enzyme
+enzyme:cyp1a2,enzyme,CYP1A2,pk,UniProt:P05177,Cytochrome P450 drug-metabolising enzyme
+enzyme:cyp2b6,enzyme,CYP2B6,pk,UniProt:P20813,Cytochrome P450 drug-metabolising enzyme
+protein:pgp,protein,P-glycoprotein (ABCB1),pk,UniProt:P08183,Efflux transporter
+enzyme:cox1,enzyme,COX-1 (PTGS1),target,UniProt:P23219,Cyclooxygenase-1
+enzyme:cox2,enzyme,COX-2 (PTGS2),target,UniProt:P35354,Cyclooxygenase-2
+enzyme:hmgcr,enzyme,HMG-CoA reductase,target,UniProt:P04035,Rate-limiting enzyme of cholesterol synthesis
+enzyme:ace,enzyme,ACE,target,UniProt:P12821,Angiotensin-converting enzyme
+enzyme:pde5,enzyme,PDE5,target,UniProt:O76074,Phosphodiesterase type 5
+enzyme:vkorc1,enzyme,VKORC1,target,UniProt:Q9BQB6,Vitamin K epoxide reductase complex subunit 1
+enzyme:sgc,enzyme,Soluble guanylate cyclase,target,UniProt:Q02108,Nitric-oxide receptor enzyme (alpha-1 subunit shown)
+protein:p2y12,protein,P2Y12 receptor,target,UniProt:Q9H244,Platelet ADP receptor
+protein:mr,protein,Mineralocorticoid receptor,target,UniProt:P08235,Aldosterone receptor
+protein:sert,protein,Serotonin transporter (SERT),target,UniProt:P31645,Serotonin reuptake transporter
+protein:mor,protein,Mu-opioid receptor,target,UniProt:P35372,Opioid receptor
+protein:atp1a1,protein,Na+/K+-ATPase alpha-1,target,UniProt:P05023,Sodium-potassium pump subunit
+protein:adrb1,protein,Beta-1 adrenergic receptor,target,UniProt:P08588,Cardiac adrenergic receptor
+protein:atp4a,protein,Gastric H+/K+-ATPase,target,UniProt:P20648,Proton pump
+pathway:haemostasis,pathway,Haemostasis (coagulation and platelet function),,,
+pathway:prostaglandin,pathway,Prostaglandin synthesis,,,
+pathway:raas,pathway,Renin-angiotensin-aldosterone system,,,
+pathway:no_cgmp,pathway,Nitric oxide - cGMP signalling,,,
+pathway:cholesterol,pathway,Cholesterol biosynthesis,,,
+class:vka,class,Vitamin K antagonist anticoagulant,,,
+class:nsaid,class,NSAID,,,
+class:antiplatelet,class,Antiplatelet agent,,,
+class:p2y12,class,P2Y12 inhibitor,,,
+class:ppi,class,Proton pump inhibitor,,,
+class:statin,class,Statin (HMG-CoA reductase inhibitor),,,
+class:macrolide,class,Macrolide antibiotic,,,
+class:azole,class,Azole antifungal,,,
+class:ssri,class,SSRI antidepressant,,,
+class:opioid,class,Opioid analgesic,,,
+class:pde5i,class,PDE5 inhibitor,,,
+class:nitrate,class,Organic nitrate,,,
+class:aceinh,class,ACE inhibitor,,,
+class:ksd,class,Potassium-sparing diuretic / aldosterone antagonist,,,
+class:glycoside,class,Cardiac glycoside,,,
+class:antiarrhythmic,class,Antiarrhythmic,,,
+class:anticonvulsant,class,Anticonvulsant,,,
+class:betablocker,class,Beta-blocker,,,
+effect:bleeding,effect,Bleeding,,,
+effect:gi_bleeding,effect,Gastrointestinal bleeding,,,
+effect:myopathy,effect,Myopathy / rhabdomyolysis,,,
+effect:serotonin,effect,Serotonin syndrome,,,
+effect:hypotension,effect,Hypotension,,,
+effect:hyperkalemia,effect,Hyperkalemia,,,
+effect:digtox,effect,Digoxin toxicity,,,
+effect:qt,effect,QT prolongation,,,
+effect:reduced_antiplatelet,effect,Reduced antiplatelet effect,,,
+effect:reduced_anticoag,effect,Reduced anticoagulant effect,,,
+effect:resp_dep,effect,Respiratory depression,,,
+effect:seizures,effect,Seizures,,,
+effect:hepatotox,effect,Hepatotoxicity,,,
+effect:pulm_tox,effect,Pulmonary toxicity,,,
+effect:bradycardia,effect,Bradycardia,,,
+effect:angioedema,effect,Angioedema,,,
+effect:hypomag,effect,Hypomagnesemia,,,
+effect:derm,effect,Serious dermatologic reactions,,,
+effect:aplastic,effect,Aplastic anemia,,,
+effect:chf,effect,Congestive heart failure,,,
+disease:vte,disease,Venous thromboembolism,,,
+disease:afib,disease,Atrial fibrillation,,,
+disease:htn,disease,Hypertension,,,
+disease:hf,disease,Heart failure,,,
+disease:hyperchol,disease,Hypercholesterolemia,,,
+disease:ed,disease,Erectile dysfunction,,,
+disease:angina,disease,Angina,,,
+disease:depression,disease,Depression,,,
+disease:pain,disease,Pain,,,
+disease:athero,disease,Atherothrombotic events (prevention),,,
+disease:gerd,disease,Gastro-oesophageal reflux disease,,,
+disease:epilepsy,disease,Epilepsy,,,
+disease:vent_arr,disease,Ventricular arrhythmias,,,
+disease:fungal,disease,Fungal infections,,,
+disease:bacterial,disease,Bacterial infections,,,
+contraindication:maoi,contraindication,Concomitant MAOI use,,,
+contraindication:nitrates,contraindication,Concomitant organic nitrate use,,,
+contraindication:strong3a4,contraindication,Concomitant strong CYP3A4 inhibitors,,,
+ingredient:warfarin,ingredient,warfarin sodium,,,Active ingredient of Warfarin
+ingredient:aspirin,ingredient,aspirin,,,Active ingredient of Aspirin
+ingredient:ibuprofen,ingredient,ibuprofen,,,Active ingredient of Ibuprofen
+ingredient:clopidogrel,ingredient,clopidogrel bisulfate,,,Active ingredient of Clopidogrel
+ingredient:omeprazole,ingredient,omeprazole,,,Active ingredient of Omeprazole
+ingredient:simvastatin,ingredient,simvastatin,,,Active ingredient of Simvastatin
+ingredient:atorvastatin,ingredient,atorvastatin calcium,,,Active ingredient of Atorvastatin
+ingredient:clarithromycin,ingredient,clarithromycin,,,Active ingredient of Clarithromycin
+ingredient:fluconazole,ingredient,fluconazole,,,Active ingredient of Fluconazole
+ingredient:ketoconazole,ingredient,ketoconazole,,,Active ingredient of Ketoconazole
+ingredient:itraconazole,ingredient,itraconazole,,,Active ingredient of Itraconazole
+ingredient:fluoxetine,ingredient,fluoxetine hydrochloride,,,Active ingredient of Fluoxetine
+ingredient:sertraline,ingredient,sertraline hydrochloride,,,Active ingredient of Sertraline
+ingredient:tramadol,ingredient,tramadol hydrochloride,,,Active ingredient of Tramadol
+ingredient:sildenafil,ingredient,sildenafil citrate,,,Active ingredient of Sildenafil
+ingredient:nitroglycerin,ingredient,nitroglycerin,,,Active ingredient of Nitroglycerin
+ingredient:lisinopril,ingredient,lisinopril,,,Active ingredient of Lisinopril
+ingredient:spironolactone,ingredient,spironolactone,,,Active ingredient of Spironolactone
+ingredient:digoxin,ingredient,digoxin,,,Active ingredient of Digoxin
+ingredient:amiodarone,ingredient,amiodarone hydrochloride,,,Active ingredient of Amiodarone
+ingredient:carbamazepine,ingredient,carbamazepine,,,Active ingredient of Carbamazepine
+ingredient:metoprolol,ingredient,metoprolol tartrate/succinate,,,Active ingredient of Metoprolol
